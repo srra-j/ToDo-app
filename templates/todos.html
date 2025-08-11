@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Your ToDos - ToDo{% endblock %}
+{% block content %}
+<main>
+  <h2>Your To-Do List</h2>
+  <form method="post" action="{{ url_for('add') }}">
+    <input name="title" placeholder="New task..." required>
+    <button type="submit">Add</button>
+  </form>
+  <ul class="todos">
+    {% for t in items %}
+      <li class="{{ 'done' if t['done'] else '' }}">
+        <a href="{{ url_for('toggle', todo_id=t['id']) }}" class="toggle">[{{ '✓' if t['done'] else ' ' }}]</a>
+        <span class="title">{{ t['title'] }}</span>
+        <a href="{{ url_for('delete', todo_id=t['id']) }}" class="delete">🗑</a>
+      </li>
+    {% else %}
+      <li class="empty">No items yet.</li>
+    {% endfor %}
+  </ul>
+</main>
+{% endblock %}

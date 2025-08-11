@@ -1,0 +1,14 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:#f6f8fa; color:#111; margin:0; padding:0; }
+.container{ max-width:800px; margin:40px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+header h1{ margin:0; font-size:24px; }
+nav a{ margin-left:10px; text-decoration:none; color:#0366d6; }
+form input[name="title"]{ width:60%; padding:8px; margin-right:8px; }
+button { padding:8px 10px; border-radius:6px; border:none; background:#0366d6; color:#fff; cursor:pointer; }
+.todos{ list-style:none; padding:0; margin-top:16px; }
+.todos li{ padding:8px 10px; border-bottom:1px solid #eee; display:flex; align-items:center; }
+.todos li.done .title{ text-decoration:line-through; color:#666; }
+.todos .toggle{ margin-right:10px; text-decoration:none; width:28px; display:inline-block; text-align:center; }
+.todos .delete{ margin-left:auto; text-decoration:none; }
+.flashes{ list-style:none; padding:0; }
+.flashes li{ background:#fff3cd; padding:8px; margin:6px 0; border-radius:6px; }
