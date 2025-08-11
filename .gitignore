@@ -1,0 +1,15 @@
+# virtual env
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# local DB, IDEs, system
+todo.db
+*.sqlite3
+.vscode/
+.idea/
+.DS_Store
